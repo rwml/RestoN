@@ -2,7 +2,11 @@
 
 ## Auteurs
 
-@Kisytloa , @Kitsoune , @Rom1-Jan , @rwml , @mart55555
+[@Kisytloa](https://github.com/Kisytloa)
+[@Kitsoune](https://github.com/Kitsoune)
+[@Rom1-Jan](https://github.com/Rom1-Jan)
+[@rwml](https://github.com/rwml)
+[@mart55555](https://github.com/mart55555)
 
 ## Installation / Configuration
 
